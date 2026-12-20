@@ -132,7 +132,7 @@ static void ShowBanner(void)
 	WRITE_LCD_CMD(GOTO_LINE1_POS0);
 	Str("ID : V25HE11M13");            /* ID first, on line 1      */
 
-	for(i=0; i<=len-16; i++)              /* project name on line 2   */
+	for(i=0; i<=len-16; i++)           /* project name on line 2   */
 	{
 		WRITE_LCD_CMD(GOTO_LINE2_POS0);
 		for(j=0; j<16; j++)
