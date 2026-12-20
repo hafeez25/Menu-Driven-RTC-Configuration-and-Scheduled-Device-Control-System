@@ -1,7 +1,7 @@
 
 # ⏰ Menu-Driven RTC Configuration and Scheduled Device Control System
 
-https://github.com/user-attachments/assets/a74b301c-273b-428f-bb15-b416d0f9fda7
+https://github.com/user-attachments/assets/5c1cf603-a66d-4ec7-9b6b-51f054fcea8a
 
 ![MCU](https://img.shields.io/badge/MCU-LPC2148-blue)
 ![Core](https://img.shields.io/badge/Core-ARM7TDMI--S-informational)
