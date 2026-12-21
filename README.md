@@ -265,9 +265,8 @@ The configuration switch is **active LOW**. When pressed, it pulls `P0.1` LOW an
 
 > ⚠️ **Important:** Ensure the firmware maps EINT0 to `P0.1` and does not configure that pin for another function.
 
-<p align="center"><img width="500" alt="WhatsApp Image 2026-10-09 at 8 19 42 PM" src="https://github.com/user-attachments/assets/5b7709cc-7f94-4e6f-8cf5-f7dbd628b6ae" />
-
-
+<p align="center">
+  <img width="500" alt="config_switch" src="https://github.com/user-attachments/assets/2aa8c88a-477c-40b8-8e36-9b6794c9f1ac" />
 </p>
 
 ## 🏁 Getting Started
