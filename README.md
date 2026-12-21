@@ -228,7 +228,7 @@ The device output is **active LOW**: the LED turns ON when `P0.4 = LOW` and OFF 
 | Connection | LPC2148 / Component | Description |
 |---|---|---|
 | `P0.4` | LED cathode (−) | GPIO output; sinks current when LOW |
-| `GND` | LPC2148 GND | Common ground |
+| `3.3v` | LED Anode (+) | Pull up resistor |
 
 **Logic table**
 
