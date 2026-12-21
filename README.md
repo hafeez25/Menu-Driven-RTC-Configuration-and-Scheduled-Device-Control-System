@@ -426,13 +426,10 @@ R3      C   0   =   +
 - **Overnight (ON > OFF):** ON when `now ≥ ON` **or** `now < OFF`.
 - **ON = OFF is rejected**, because the period would be unclear.
 - The schedule repeats every day.
+<p align="center">
+  <img width="500" alt="schedule_logic_white (1)" src="https://github.com/user-attachments/assets/f8d66eb0-f480-453e-b32a-c53e54b8bda4" />
+</p>
 
-```
-Hour        0  3  6  9  12 15 18 21
-Same-day    ░░░░░░░░░████████░░░░░░░    ON 09:00  OFF 17:00
-Overnight   ██████░░░░░░░░░░░░░░░░██    ON 22:00  OFF 06:00
-            █ = device ON   ░ = device OFF
-```
 
 ## ✅ Input Validation
 
