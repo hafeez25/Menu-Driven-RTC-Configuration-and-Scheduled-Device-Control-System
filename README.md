@@ -238,8 +238,8 @@ The device output is **active LOW**: the LED turns ON when `P0.4 = LOW` and OFF 
 | `HIGH (1)` | ⚫ OFF |
 
 > ⚠️ **Important:** Connect a suitable current-limiting resistor in series with the LED. Confirm that the GPIO sink current and total port current remain within the LPC2148 datasheet limits.
-<p align="center"><img width="500" alt="image" src="https://github.com/user-attachments/assets/77e5e405-aa9d-40a7-a302-f56b6ed5809c" />
-
+<p align="center">
+ <img width="500" alt="led_output (1)" src="https://github.com/user-attachments/assets/5833e651-74dd-4f4f-9029-ea9ec3396b90" />
 </p>
 
 ### 4. 🔘 Configuration Switch (EINT0)
