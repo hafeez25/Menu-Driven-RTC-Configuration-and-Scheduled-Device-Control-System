@@ -196,7 +196,7 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 - `+5V` is shown for a typical LCD module; verify its voltage requirements and ensure the LPC2148 GPIO voltage limits are respected.
 
 
-<p align="center"><img width="1280" height="853" alt="WhatsApp Image 2026-10-09 at 8 23 55 PM" src="https://github.com/user-attachments/assets/29d42a1f-81fb-4c99-a190-e19640b54b04" />
+<p align="center"><img width="500" alt="WhatsApp Image 2026-10-09 at 8 23 55 PM" src="https://github.com/user-attachments/assets/29d42a1f-81fb-4c99-a190-e19640b54b04" />
 
 </p>
 
@@ -219,7 +219,7 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 - The row and column combination identifies the pressed key.
 
 > 💡 **Wiring tip:** Verify the keypad's row and column labels against its datasheet or pinout. Configure the GPIO pins correctly in your firmware and use suitable pull-up or pull-down settings for reliable key detection.
-<p align="center"><img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/bae1af7c-fab6-4aff-af00-8da086ad9ef9" />
+<p align="center"><img width="500" alt="image" src="https://github.com/user-attachments/assets/bae1af7c-fab6-4aff-af00-8da086ad9ef9" />
 
 ### 3. 💡 Device Output (Active LOW)
 
@@ -238,7 +238,7 @@ The device output is **active LOW**: the LED turns ON when `P0.4 = LOW` and OFF 
 | `HIGH (1)` | ⚫ OFF |
 
 > ⚠️ **Important:** Connect a suitable current-limiting resistor in series with the LED. Confirm that the GPIO sink current and total port current remain within the LPC2148 datasheet limits.
-<p align="center"><img width="1872" height="1264" alt="image" src="https://github.com/user-attachments/assets/77e5e405-aa9d-40a7-a302-f56b6ed5809c" />
+<p align="center"><img width="500" alt="image" src="https://github.com/user-attachments/assets/77e5e405-aa9d-40a7-a302-f56b6ed5809c" />
 
 </p>
 
@@ -265,7 +265,7 @@ The configuration switch is **active LOW**. When pressed, it pulls `P0.1` LOW an
 
 > ⚠️ **Important:** Ensure the firmware maps EINT0 to `P0.1` and does not configure that pin for another function.
 
-<p align="center"><img width="1280" height="853" alt="WhatsApp Image 2026-10-09 at 8 19 42 PM" src="https://github.com/user-attachments/assets/5b7709cc-7f94-4e6f-8cf5-f7dbd628b6ae" />
+<p align="center"><img width="500" alt="WhatsApp Image 2026-10-09 at 8 19 42 PM" src="https://github.com/user-attachments/assets/5b7709cc-7f94-4e6f-8cf5-f7dbd628b6ae" />
 
 
 </p>
@@ -346,30 +346,23 @@ flowchart TD
     I --> E
 ```
 
-## 📺 LCD Screens
+## •📺 LCD Screens
 
-### • 🖥️ Run screen and menu
+<h3 align="center"> • 🖥️ Run screen and menu</h3>
 
-<table>
-  <tr>
-    <td align="center"><img width="321" height="157" alt="Screenshot 2026-09-29 200423" src="https://github.com/user-attachments/assets/b7d065f6-0d01-4885-bfea-f1ae485fb5cb"/><br><sub><b>Run screen</b><br><code>00:00:47 THU OFF</code><br><code>SCHEDULE NOT SET</code></sub></td>
-    <td align="center"><img width="315" height="160" alt="Screenshot 2026-09-29 200013" src="https://github.com/user-attachments/assets/26a4cfcc-6b67-40cf-a9b5-106285bf9a0c" /><br><sub><b>RTC not set</b><br><code>RTC NOT SET</code><br><code>PRESS SW TO SET</code></sub></td>
-    <td align="center"><img width="307" height="155" alt="Screenshot 2026-09-29 200032" src="https://github.com/user-attachments/assets/b0dbcc1e-f769-4a65-9518-4babb603af6b" /><br><sub><b>Main menu</b><br><code>1:RTC 2:SCHD</code><br><code>3:PIN 4:EXIT</code></sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img width="500" alt="Run screen and menu animation" src="https://github.com/user-attachments/assets/945c25ac-8d9f-4b78-be98-e782d69757e6" />
+</p>
 
-### • 🔐 PIN entry and lockout
+##
 
-<table>
-  <tr>
-    <td align="center"><img width="311" height="167" alt="Screenshot 2026-09-29 200053" src="https://github.com/user-attachments/assets/7f156742-dc03-41d7-a698-62f5765b4271" /><br><sub><b>PIN entry</b><br><code>ENTER RTC PIN-4D</code></sub></td>
-    <td align="center"><img width="327" height="157" alt="Screenshot 2026-09-29 231124" src="https://github.com/user-attachments/assets/16846b81-6bea-4468-acbf-e6d51d0b269f" /><br><sub><b>Wrong PIN</b><br><code>WRONG PIN / TRY AGAIN</code></sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img width="322" height="168" alt="Screenshot 2026-09-29 200325" src="https://github.com/user-attachments/assets/eba67417-105d-4827-8717-d43810a2d20e" /><br><sub><b>Locked</b><br><code>TOO MANY TRIES / LOCKED 30 SEC</code></sub></td>
-    <td align="center"><img width="316" height="161" alt="Screenshot 2026-09-29 231138" src="https://github.com/user-attachments/assets/5fa06a6c-6caf-4bca-9c9d-482422acde1a" /><br><sub><b>Countdown</b><br><code>RTC LOCKED / WAIT 27 SEC</code></sub></td>
-  </tr>
-</table>
+<h3 align="center"> • 🔐 PIN entry and lockout</h3>
+
+<p align="center">
+  <img width="500" alt="pin_lockout" src="https://github.com/user-attachments/assets/744c3da4-0bb0-49c4-a072-68e7ed7f32c0" />
+</p>
+
+##
 
 ### • 🔑 Change PIN
 
@@ -380,6 +373,8 @@ flowchart TD
     <td align="center"><img width="321" height="167" alt="Screenshot 2026-09-29 200146" src="https://github.com/user-attachments/assets/db0e6f28-c456-4e43-b0a2-8ede67d952e2" /><br><sub><b>Done</b><br><code>PIN CHANGED SUCCESSFULLY</code></sub></td>
   </tr>
 </table>
+
+##
 
 ### • 🕒 Set the RTC
 
@@ -398,6 +393,8 @@ flowchart TD
   </tr>
 </table>
 
+##
+
 ### • 📅 Set the schedule
 
 <table>
@@ -408,6 +405,8 @@ flowchart TD
     <td align="center"><img width="322" height="175" alt="Screenshot 2026-09-29 202033" src="https://github.com/user-attachments/assets/dfa06efb-4371-4187-a427-54581c6c5480" /><br><sub><b>OFF minute</b> (0-59)</sub></td>
   </tr>
 </table>
+
+##
 
 ## 📋 Menu System
 
