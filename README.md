@@ -351,7 +351,7 @@ flowchart TD
 <h3 align="center"> • 🖥️ Run screen and menu</h3>
 
 <p align="center">
-  <img width="500" alt="Run screen and menu animation" src="https://github.com/user-attachments/assets/945c25ac-8d9f-4b78-be98-e782d69757e6" />
+  <img width="300" alt="Run screen and menu animation" src="https://github.com/user-attachments/assets/945c25ac-8d9f-4b78-be98-e782d69757e6" />
 </p>
 
 ##
@@ -359,7 +359,7 @@ flowchart TD
 <h3 align="center"> • 🔐 PIN entry and lockout</h3>
 
 <p align="center">
-  <img width="500" alt="pin_lockout" src="https://github.com/user-attachments/assets/744c3da4-0bb0-49c4-a072-68e7ed7f32c0" />
+  <img width="300" alt="pin_lockout" src="https://github.com/user-attachments/assets/744c3da4-0bb0-49c4-a072-68e7ed7f32c0" />
 </p>
 
 ##
