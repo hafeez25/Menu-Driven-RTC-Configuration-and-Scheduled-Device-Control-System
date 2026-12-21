@@ -1,7 +1,11 @@
 
 # ⏰ Menu-Driven RTC Configuration and Scheduled Device Control System
 
-https://github.com/user-attachments/assets/2f3cea4f-4eab-4a0b-9e02-a28aadb5898c
+<p align="center">
+  <img src="./rtc_project_animation.gif"
+       alt="RTC Project Animation"
+       width="800">
+</p>
 
 ![MCU](https://img.shields.io/badge/MCU-LPC2148-blue)
 ![Core](https://img.shields.io/badge/Core-ARM7TDMI--S-informational)
