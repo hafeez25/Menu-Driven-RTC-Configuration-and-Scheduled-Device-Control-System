@@ -1,21 +1,21 @@
-
-# ⏰ Menu-Driven RTC Configuration and Scheduled Device Control System
+ <h1 align="center">⏰ Menu-Driven RTC Configuration and Scheduled Device Control System</h1>
 
 <p align="center">
-  <img src="./rtc_project_animation.gif"
-       alt="RTC Project Animation"
-       width="800">
+  A 16×2 LCD shows the live date and time. A 4×4 keypad menu, <strong>locked behind a 4-digit PIN</strong>, lets you set the clock and a daily ON/OFF schedule. The board then switches a device (LED, relay, etc.) automatically.
 </p>
 
-![MCU](https://img.shields.io/badge/MCU-LPC2148-blue)
-![Core](https://img.shields.io/badge/Core-ARM7TDMI--S-informational)
-![Language](https://img.shields.io/badge/Language-Embedded%20C-brightgreen)
-![IDE](https://img.shields.io/badge/IDE-Keil%20%C2%B5Vision-orange)
-![Programmer](https://img.shields.io/badge/Programmer-Flash%20Magic-lightgrey)
-![Status](https://img.shields.io/badge/Status-Working-success)
+ <p align="center">
+  <img width="800" height="450" alt="rtc_project_animation (1)" src="https://github.com/user-attachments/assets/99b6ba89-6e99-4a2a-a611-e794f8ec5153" />
+</p>
 
-
-A 16×2 LCD shows the live date and time. A 4×4 keypad menu, **locked behind a 4-digit PIN**, lets you set the clock and a daily ON/OFF schedule. The board then switches a device (LED, relay, etc.) automatically.
+<p align="center">
+  <img src="https://img.shields.io/badge/MCU-LPC2148-blue">
+  <img src="https://img.shields.io/badge/Core-ARM7TDMI--S-informational">
+  <img src="https://img.shields.io/badge/Language-Embedded%20C-brightgreen">
+  <img src="https://img.shields.io/badge/IDE-Keil%20%C2%B5Vision-orange">
+  <img src="https://img.shields.io/badge/Programmer-Flash%20Magic-lightgrey">
+  <img src="https://img.shields.io/badge/Status-Working-success">
+</p>
 
 ## 📑 Table of Contents
 
