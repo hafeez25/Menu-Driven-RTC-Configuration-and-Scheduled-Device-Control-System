@@ -5,7 +5,7 @@
 </p>
 
  <p align="center">
-  <img width="800" height="450" alt="rtc_project_animation (1)" src="https://github.com/user-attachments/assets/99b6ba89-6e99-4a2a-a611-e794f8ec5153" />
+<img width="1200" height="675" alt="rtc_project_animation_white" src="https://github.com/user-attachments/assets/6c444ba8-7be1-470c-b4bf-6aa43ea3c72d" />
 </p>
 
 <p align="center">
@@ -348,45 +348,29 @@ flowchart TD
 
 ## 📺 LCD Screens
 
-<h3 align="center"> • 🖥️ Run screen and menu</h3>
+<table align="center">
+  <tr>
+    <th width="33%">🖥️ Run screen and menu</th>
+    <th width="33%">🔐 PIN entry and lockout</th>
+    <th width="33%">🔑 Change PIN</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="300" alt="Run screen and menu animation" src="https://github.com/user-attachments/assets/945c25ac-8d9f-4b78-be98-e782d69757e6" /></td>
+    <td align="center"><img width="300" alt="PIN entry and lockout animation" src="https://github.com/user-attachments/assets/2bb39cde-f9d0-4c66-9b83-3377598a254c" /></td>
+    <td align="center"><img width="300" alt="Change PIN animation" src="https://github.com/user-attachments/assets/f4a90169-8b9d-451d-8c12-8dd30a3836db" /></td>
+  </tr>
+</table>
 
-<p align="center">
-  <img width="300" alt="Run screen and menu animation" src="https://github.com/user-attachments/assets/945c25ac-8d9f-4b78-be98-e782d69757e6" />
-</p>
-
-##
-
-<h3 align="center"> • 🔐 PIN entry and lockout</h3>
-
-<p align="center">
-<img width="300" alt="2_pin_and_lockout" src="https://github.com/user-attachments/assets/2bb39cde-f9d0-4c66-9b83-3377598a254c" />
-</p>
-
-##
-
-<h3 align="center"> • 🔑 Change PIN</h3>
-
-<p align="center">
-  <img width="300" alt="3_change_pin" src="https://github.com/user-attachments/assets/f4a90169-8b9d-451d-8c12-8dd30a3836db" />
-</p>
-
-##
-
-<h3 align="center">• 🕒 Set the RTC</h3>
-
-<p align="center">
-  <img width="300" alt="4_set_rtc" src="https://github.com/user-attachments/assets/ea7d828a-d2e8-499e-8684-cf0cdc36ba86" />
-</p>
-
-##
-
-<h3 align="center">• 📅 Set the schedule</h3>
-
-<p align="center">
-  <img width="300" alt="5_set_schedule" src="https://github.com/user-attachments/assets/9084ae8e-b9aa-43ae-a5c4-3cfeffe1e61a" />
-</p>
-
-
+<table align="center">
+  <tr>
+    <th width="50%">🕒 Set the RTC</th>
+    <th width="50%">📅 Set the schedule</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="300" alt="Set RTC animation" src="https://github.com/user-attachments/assets/ea7d828a-d2e8-499e-8684-cf0cdc36ba86" /></td>
+    <td align="center"><img width="300" alt="Set schedule animation" src="https://github.com/user-attachments/assets/9084ae8e-b9aa-43ae-a5c4-3cfeffe1e61a" /></td>
+  </tr>
+</table>
 
 ## 📋 Menu System
 
