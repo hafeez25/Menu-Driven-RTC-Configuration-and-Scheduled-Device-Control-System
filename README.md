@@ -346,7 +346,7 @@ flowchart TD
     I --> E
 ```
 
-## •📺 LCD Screens
+## 📺 LCD Screens
 
 <h3 align="center"> • 🖥️ Run screen and menu</h3>
 
@@ -359,54 +359,34 @@ flowchart TD
 <h3 align="center"> • 🔐 PIN entry and lockout</h3>
 
 <p align="center">
-  <img width="300" alt="pin_lockout" src="https://github.com/user-attachments/assets/744c3da4-0bb0-49c4-a072-68e7ed7f32c0" />
+<img width="300" alt="2_pin_and_lockout" src="https://github.com/user-attachments/assets/2bb39cde-f9d0-4c66-9b83-3377598a254c" />
 </p>
 
 ##
 
-### • 🔑 Change PIN
+<h3 align="center"> • 🔑 Change PIN</h3>
 
-<table>
-  <tr>
-    <td align="center"><img width="313" height="166" alt="Screenshot 2026-09-29 200109" src="https://github.com/user-attachments/assets/e04434ee-c5b5-4053-b556-09c0ab7107c6" /><br><sub><b>New PIN</b><br><code>NEW PIN(4 DIG)</code></sub></td>
-    <td align="center"><img width="316" height="165" alt="Screenshot 2026-09-29 200130" src="https://github.com/user-attachments/assets/f5fa5f21-a13b-4a5a-959d-60e83dc6a223" /><br><sub><b>Confirm</b><br><code>CONFIRM NEW PIN</code></sub></td>
-    <td align="center"><img width="321" height="167" alt="Screenshot 2026-09-29 200146" src="https://github.com/user-attachments/assets/db0e6f28-c456-4e43-b0a2-8ede67d952e2" /><br><sub><b>Done</b><br><code>PIN CHANGED SUCCESSFULLY</code></sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img width="300" alt="3_change_pin" src="https://github.com/user-attachments/assets/f4a90169-8b9d-451d-8c12-8dd30a3836db" />
+</p>
 
 ##
 
-### • 🕒 Set the RTC
+<h3 align="center">• 🕒 Set the RTC</h3>
 
-<table>
-  <tr>
-    <td align="center"><img width="326" height="167" alt="Screenshot 2026-09-29 201526" src="https://github.com/user-attachments/assets/7f36e6b4-6f60-448b-8be9-cfe0fbf8d0cb" /><br><sub><b>Hour</b> (0-23)</sub></td>
-    <td align="center"><img width="317" height="162" alt="Screenshot 2026-09-29 201608" src="https://github.com/user-attachments/assets/3f47d921-b9b9-475d-9c65-b8555d425076" /><br><sub><b>Minute</b> (0-59)</sub></td>
-    <td align="center"><img width="317" height="162" alt="Screenshot 2026-09-29 201625" src="https://github.com/user-attachments/assets/523a3744-e4de-4cd0-becc-c75763184a63" /><br><sub><b>Second</b> (0-59)</sub></td>
-    <td align="center"><img width="321" height="166" alt="Screenshot 2026-09-29 201642" src="https://github.com/user-attachments/assets/0d8a2dfb-6702-4485-870a-aef783554f90" /><br><sub><b>Day</b> (0 SUN - 6 SAT)</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img width="316" height="160" alt="Screenshot 2026-09-29 201656" src="https://github.com/user-attachments/assets/96b2a844-4271-44ea-8e21-45fcfd421421" /><br><sub><b>Date</b> (1-31)</sub></td>
-    <td align="center"><img width="315" height="167" alt="Screenshot 2026-09-29 201746" src="https://github.com/user-attachments/assets/47a5365d-03cc-4523-9f69-462d1a3112e2" /><br><sub><b>Month</b> (1-12)</sub></td>
-    <td align="center"><img width="320" height="162" alt="Screenshot 2026-09-29 201824" src="https://github.com/user-attachments/assets/a705f733-0e09-445d-a55f-9eb2b66e459a" /><br><sub><b>Year</b> (2000-2030)</sub></td>
-    <td align="center"><img width="321" height="161" alt="Screenshot 2026-09-29 201848" src="https://github.com/user-attachments/assets/f38809ee-19b7-4258-ae01-93872648df28" /><br><sub><b>Saved</b><br><code>RTC UPDATED</code></sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img width="300" alt="4_set_rtc" src="https://github.com/user-attachments/assets/ea7d828a-d2e8-499e-8684-cf0cdc36ba86" />
+</p>
 
 ##
 
-### • 📅 Set the schedule
+<h3 align="center">• 📅 Set the schedule</h3>
 
-<table>
-  <tr>
-    <td align="center"><img width="321" height="158" alt="Screenshot 2026-09-29 201924" src="https://github.com/user-attachments/assets/74b7b411-73e2-4b0c-b5ee-cbef52896f74" /><br><sub><b>ON hour</b> (0-23)</sub></td>
-    <td align="center"><img width="320" height="172" alt="Screenshot 2026-09-29 201942" src="https://github.com/user-attachments/assets/67e5dc08-c524-41fc-bd36-8e12e0fa6983" /><br><sub><b>ON minute</b> (0-59)</sub></td>
-    <td align="center"><img width="338" height="161" alt="Screenshot 2026-09-29 201957" src="https://github.com/user-attachments/assets/35b79b88-7bbc-47d3-a67b-6d2e11e94149" /><br><sub><b>OFF hour</b> (0-23)</sub></td>
-    <td align="center"><img width="322" height="175" alt="Screenshot 2026-09-29 202033" src="https://github.com/user-attachments/assets/dfa06efb-4371-4187-a427-54581c6c5480" /><br><sub><b>OFF minute</b> (0-59)</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img width="300" alt="5_set_schedule" src="https://github.com/user-attachments/assets/9084ae8e-b9aa-43ae-a5c4-3cfeffe1e61a" />
+</p>
 
-##
+
 
 ## 📋 Menu System
 
