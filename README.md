@@ -181,7 +181,6 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 | `P0.14` | D6 | Data bit 6 |
 | `P0.15` | D7 | Data bit 7 |
 | `P0.16` | RS | Register Select |
-| `P0.17` | RW | Read/Write |
 | `P0.18` | EN | Enable |
 | GND | VSS | Ground |
 | +5V* | VDD | LCD power |
