@@ -19,7 +19,7 @@
 
 ## 📑 Table of Contents
 
-- 🖥️ [At a Glance](#at-a-glance)
+- 🖥️ [At a Glance](#-at-a-glance)
 - 🎯 [Aim](#aim)
 - ✨ [Features](#features)
 - 🔧 [Hardware Required](#hardware-required)
@@ -163,7 +163,6 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 |---|---|---|---|
 | Device control / LED | `P0.4` | OUTPUT | 🔴 **LOW = ON** · HIGH = OFF |
 
-> ⚠️ **Important:** Verify these pins against your actual firmware and wiring before publishing. This mapping has potential conflicts if the LCD RS/EN pins are also assigned to keypad or interrupt functions elsewhere in the project.
 
 > ⚠️ **P0.14 is also the ISP-entry pin.** The LCD uses P0.14 as data line D6. Make sure the LCD does not hold P0.14 LOW while the board resets, or it will enter ISP mode instead of running your program.
 
@@ -195,9 +194,8 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 - Use a potentiometer (typically 10 kΩ) to adjust display contrast.
 - `+5V` is shown for a typical LCD module; verify its voltage requirements and ensure the LPC2148 GPIO voltage limits are respected.
 
-
-<p align="center"><img width="500" alt="WhatsApp Image 2026-10-09 at 8 23 55 PM" src="https://github.com/user-attachments/assets/29d42a1f-81fb-4c99-a190-e19640b54b04" />
-
+<p align="center">
+ <img width="500" alt="WhatsApp Image 2026-10-09 at 8 23 55 PM" src="https://github.com/user-attachments/assets/29d42a1f-81fb-4c99-a190-e19640b54b04" />
 </p>
 
 ### 2. ⌨️ 4×4 Matrix Keypad
@@ -219,7 +217,9 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 - The row and column combination identifies the pressed key.
 
 > 💡 **Wiring tip:** Verify the keypad's row and column labels against its datasheet or pinout. Configure the GPIO pins correctly in your firmware and use suitable pull-up or pull-down settings for reliable key detection.
-<p align="center"><img width="500" alt="image" src="https://github.com/user-attachments/assets/bae1af7c-fab6-4aff-af00-8da086ad9ef9" />
+<p align="center">
+ <img width="500" alt="image" src="https://github.com/user-attachments/assets/bae1af7c-fab6-4aff-af00-8da086ad9ef9" />
+</p>
 
 ### 3. 💡 Device Output (Active LOW)
 
@@ -228,7 +228,7 @@ The device output is **active LOW**: the LED turns ON when `P0.4 = LOW` and OFF 
 | Connection | LPC2148 / Component | Description |
 |---|---|---|
 | `P0.4` | LED cathode (−) | GPIO output; sinks current when LOW |
-| `3.3v` | LED Anode (+) | Pull up resistor |
+| `3.3 V` | LED anode (+) through a series resistor | Supplies the LED |
 
 **Logic table**
 
@@ -259,7 +259,7 @@ The configuration switch is **active LOW**. When pressed, it pulls `P0.1` LOW an
 | Pressed | `LOW (0)` | Falling-edge interrupt triggers |
 
 **Wiring notes**
-- Enable the appropriate internal pull-up, or add an external pull-up resistor to `3.3 V`.
+- No external pull-up was fitted on the tested board, and the switch worked as-is. The LPC2148 datasheet does not document an internal pull-up on `P0.1`, so if your board shows false triggers or a stuck button, add a `10 kΩ` pull-up resistor to `3.3 V`.
 - Configure `P0.1` for the intended EINT function in the PINSEL registers.
 - Configure EINT0 for falling-edge detection and clear the interrupt flag in the interrupt handler.
 
@@ -268,6 +268,7 @@ The configuration switch is **active LOW**. When pressed, it pulls `P0.1` LOW an
 <p align="center">
  <img width="500" alt="config_switch (2)" src="https://github.com/user-attachments/assets/8fbc6354-52b1-4576-97ac-9478d8977868" />
 </p>
+<p align="center"><sub>Pull-up shown for reference; not fitted on the tested board.</sub></p>
 
 ## 🏁 Getting Started
 
@@ -354,9 +355,9 @@ flowchart TD
     <th width="33%">🔑 Change PIN</th>
   </tr>
   <tr>
-    <td align="center"><img width="300" alt="Run screen and menu animation" src="https://github.com/user-attachments/assets/945c25ac-8d9f-4b78-be98-e782d69757e6" /></td>
-    <td align="center"><img width="300" alt="PIN entry and lockout animation" src="https://github.com/user-attachments/assets/2bb39cde-f9d0-4c66-9b83-3377598a254c" /></td>
-    <td align="center"><img width="300" alt="Change PIN animation" src="https://github.com/user-attachments/assets/f4a90169-8b9d-451d-8c12-8dd30a3836db" /></td>
+    <td align="center"><img width="300" alt="rtc_best_white" src="https://github.com/user-attachments/assets/5a339b1f-dfe7-49fa-80eb-7b111f71c89b" /></td>
+    <td align="center"><img width="300" alt="2_pin_and_lockout (1)" src="https://github.com/user-attachments/assets/e9416efc-9ba8-40ef-8a90-e13c2eac1c81" /></td>
+    <td align="center"><img width="300" alt="3_change_pin (1)" src="https://github.com/user-attachments/assets/6e3f3342-7cd7-47c1-9430-e95130c14a9f" /></td>
   </tr>
 </table>
 
@@ -366,8 +367,8 @@ flowchart TD
     <th width="50%">📅 Set the schedule</th>
   </tr>
   <tr>
-    <td align="center"><img width="300" alt="Set RTC animation" src="https://github.com/user-attachments/assets/ea7d828a-d2e8-499e-8684-cf0cdc36ba86" /></td>
-    <td align="center"><img width="300" alt="Set schedule animation" src="https://github.com/user-attachments/assets/9084ae8e-b9aa-43ae-a5c4-3cfeffe1e61a" /></td>
+    <td align="center"><img width="300" alt="4_set_rtc (1)" src="https://github.com/user-attachments/assets/b2547023-5f25-416e-809c-4bc11150dc28" /></td>
+    <td align="center"><img width="300" alt="5_set_schedule (1)" src="https://github.com/user-attachments/assets/a38300e7-e25d-4be9-a6aa-5e3a915e7254" /></td>
   </tr>
 </table>
 
@@ -477,7 +478,7 @@ R3      C   0   =   +
 | LCD blank / dark boxes | Contrast pot, VCC/GND, RS/RW/EN wiring |
 | LCD shows garbage | D0–D7 order (P0.8–P0.15), RW tied correctly |
 | Keypad wrong or no keys | Row/column order, pull-ups on columns |
-| Config switch does nothing | Pull-up on P0.1, switch to GND |
+| Config switch does nothing | Switch wired between P0.1 and GND; try an external 10 kΩ pull-up to 3.3 V |
 | Device works backwards | Active-LOW wiring; or swap `DEVICE_ON()` / `DEVICE_OFF()` in `main.c` |
 | Locked out of RTC menu | Wait 30 s |
 | Forgot PIN | Default is `1234`; a full reflash resets it |
