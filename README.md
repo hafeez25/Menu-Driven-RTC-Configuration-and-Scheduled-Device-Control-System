@@ -141,7 +141,7 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 |---|---|---|---|
 | Data D0–D7 | `P0.8–P0.15` | OUTPUT | 8-bit parallel data |
 | Register Select (RS) | `P0.16` | OUTPUT | Selects command or data |
-| Read/Write (RW) | `P0.17` | OUTPUT | LOW for write operation |
+| Read/Write (RW) | `GND` | — | Tied to GND (write-only); no GPIO used |
 | Enable (EN) | `P0.18` | OUTPUT | LCD enable signal |
 
 ### ⌨️ 4×4 Keypad
@@ -186,11 +186,11 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 | GND | VSS | Ground |
 | +5V* | VDD | LCD power |
 | Potentiometer wiper | V0 / VEE | Contrast adjustment |
-| GND | R/W reference | Use only if RW is permanently grounded instead of controlled by a GPIO |
+| GND | RW | Tied LOW for write-only operation |
 
 **LCD wiring notes**
 - Configure the LCD for **8-bit mode**.
-- Connect `RW` to `P0.17` only if the firmware controls this pin; otherwise, connect it to GND for write-only operation.
+- `RW` is tied to GND (write-only mode), so `P0.17` is not used.
 - Use a potentiometer (typically 10 kΩ) to adjust display contrast.
 - `+5V` is shown for a typical LCD module; verify its voltage requirements and ensure the LPC2148 GPIO voltage limits are respected.
 
