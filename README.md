@@ -195,7 +195,7 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 - `+5V` is shown for a typical LCD module; verify its voltage requirements and ensure the LPC2148 GPIO voltage limits are respected.
 
 <p align="center">
- <img width="500" alt="WhatsApp Image 2026-10-09 at 8 23 55 PM" src="https://github.com/user-attachments/assets/29d42a1f-81fb-4c99-a190-e19640b54b04" />
+ <img width="500" alt="lpc2148_lcd_wiring" src="https://github.com/user-attachments/assets/d2dfd7cc-4a2d-4f8e-9654-2532c345d847" />
 </p>
 
 ### 2. ⌨️ 4×4 Matrix Keypad
@@ -218,7 +218,7 @@ Build a menu-driven RTC and scheduled device controller on the LPC2148, with PIN
 
 > 💡 **Wiring tip:** Verify the keypad's row and column labels against its datasheet or pinout. Configure the GPIO pins correctly in your firmware and use suitable pull-up or pull-down settings for reliable key detection.
 <p align="center">
- <img width="500" alt="image" src="https://github.com/user-attachments/assets/bae1af7c-fab6-4aff-af00-8da086ad9ef9" />
+ <img width="500" alt="lpc2148_keypad_wiring" src="https://github.com/user-attachments/assets/d1d9b592-1dee-43cb-bac8-e191858a736e" />
 </p>
 
 ### 3. 💡 Device Output (Active LOW)
