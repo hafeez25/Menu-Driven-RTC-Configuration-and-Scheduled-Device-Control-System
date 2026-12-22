@@ -455,20 +455,20 @@ R3      C   0   =   +
 
 | # | Test | Expected | Pass |
 |---|---|---|---|
-| 1 | Power on | Clock screen appears | ☐ |
-| 2 | Wait a few seconds | Line 2 alternates date / schedule | ☐ |
-| 3 | Press config switch | Menu appears | ☐ |
-| 4 | Option 1, wrong PIN × 3 | RTC locks 30 s with countdown | ☐ |
-| 5 | Option 1, correct PIN, Hour = 24 | Rejected, re-prompted | ☐ |
-| 6 | Set a valid time, confirm | Clock updates | ☐ |
-| 7 | Type digits, press `C` repeatedly | Digits erase one by one, then cancel | ☐ |
-| 8 | Option 2, ON = OFF | Rejected | ☐ |
-| 9 | Option 2, ON +1 min, OFF +2 min | Device switches on schedule | ☐ |
-| 10 | Option 3, change PIN, re-enter with new PIN | Accepted | ☐ |
-| 11 | Set 30 Feb, or 29 Feb in a non-leap year | Rejected | ☐ |
-| 12 | Leave a field idle 10 s | Returns to menu | ☐ |
-| 13 | Leave the menu idle 10 s | Returns to run screen | ☐ |
-| 14 | Power off and on (VBAT fitted) | Time and date unchanged | ☐ |
+| 1 | Power on | Clock screen appears | ✅ |
+| 2 | Wait a few seconds | Line 2 alternates date / schedule | ✅ |
+| 3 | Press config switch | Menu appears | ✅ |
+| 4 | Option 1, wrong PIN × 3 | RTC locks 30 s with countdown | ✅ |
+| 5 | Option 1, correct PIN, Hour = 24 | Rejected, re-prompted | ✅ |
+| 6 | Set a valid time, confirm | Clock updates | ✅ |
+| 7 | Type digits, press `C` repeatedly | Digits erase one by one, then cancel | ✅ |
+| 8 | Option 2, ON = OFF | Rejected | ✅ |
+| 9 | Option 2, ON +1 min, OFF +2 min | Device switches on schedule | ✅ |
+| 10 | Option 3, change PIN, re-enter with new PIN | Accepted | ✅ |
+| 11 | Set 30 Feb, or 29 Feb in a non-leap year | Rejected | ✅ |
+| 12 | Leave a field idle 10 s | Returns to menu | ✅ |
+| 13 | Leave the menu idle 10 s | Returns to run screen | ✅ |
+| 14 | Power off and on (VBAT fitted) | Time and date unchanged | ✅ |
 
 ## 🔧 Troubleshooting
 
@@ -552,3 +552,5 @@ project/
 ## 👤 Author
 
 **Mohammad Hafeez** · [@hafeez25](https://github.com/hafeez25)
+
+⭐ If you found this project useful, please consider giving it a **star**. It helps others find it and motivates me to build more!
